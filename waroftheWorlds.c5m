@@ -1,0 +1,5 @@
+description        "A mod for Conquest of Elysium 5 that intends to add a fully playable martian faction from War of the Worlds."
+
+newclass
+setclassname       "The Invader"
+
