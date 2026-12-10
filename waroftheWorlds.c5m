@@ -1,5 +1,28 @@
 description        "A mod for Conquest of Elysium 5 that intends to add a fully playable martian faction from War of the Worlds."
 
+#Creating the War of the Worlds Class
 newclass
 setclassname       "The Invader"
+
+
+#Defining Monster Units
+
+#Martian (Base Starting Unit)
+newmonster "Martian"
+descr "An amalgamation of a brain with tentacles.^Does not seem of this world."
+hp <10>
+str <4>
+mor <8>
+mr <4>
+armor <0>
+rank <1>
+
+#Automaton (Early game spam)
+descr "A tumbling mess of metal and wires."
+hp <5>
+str <4>
+mor <4>
+mr <0>
+armor <0>
+rank <1>
 
